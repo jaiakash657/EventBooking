@@ -39,43 +39,6 @@ This project demonstrates real-world concepts like authentication, role-based ac
 
 ---
 
-## 🗂️ Project Structure
-
-EventBooking/
-│
-├── backend/
-│ ├── models/
-│ │ ├── User.js
-│ │ ├── Event.js
-│ │ └── Booking.js
-│ ├── routes/
-│ │ ├── auth.js
-│ │ ├── events.js
-│ │ └── bookings.js
-│ ├── middleware/
-│ │ └── auth.js
-│ ├── server.js
-│ └── .env
-│
-└── frontend/
-├── src/
-│ ├── components/
-│ │ └── Navbar.jsx
-│ ├── pages/
-│ │ ├── Login.jsx
-│ │ ├── Register.jsx
-│ │ ├── Events.jsx
-│ │ ├── MyBookings.jsx
-│ │ └── Admin.jsx
-│ ├── App.jsx
-│ ├── main.jsx
-│ └── index.css
-
-yaml
-Copy code
-
----
-
 ## ⚙️ Environment Variables
 
 Create a `.env` file inside the `backend` folder:

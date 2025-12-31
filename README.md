@@ -1,32 +1,29 @@
-# 🎟️ Event Booking System (MERN Stack)
+# Event Booking System (MERN Stack)
 
-A full-stack **Event Booking System** built using the **MERN stack** that allows users to browse events, book tickets, and manage bookings, while admins can manage and seed events.  
-This project demonstrates real-world concepts like authentication, role-based access, database consistency, and dynamic UI updates.
+A full-stack Event Booking System built using the MERN stack. The application allows users to browse events, book tickets, and manage bookings with secure authentication. Admin users can manage and seed events for demonstration purposes.
 
 ---
 
-## 🚀 Features
+## Features
 
-### 👤 User Features
-- User Registration & Login (JWT Authentication)
+### User Features
+- User registration and login using JWT authentication
 - Browse available events
-- View event details (date, location, price, seats)
+- View event details such as date, location, price, and seat availability
 - Book tickets for events
-- View personal bookings
 - Real-time seat availability updates
 
-### 🛠️ Admin Features
-- Admin-only access to manage events
-- Seed sample events into the database (one-click)
-- Role-based authorization
+### Admin Features
+- Admin-only access for event management
+- Ability to seed sample events into the database for demo/testing
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 ### Frontend
 - React (Vite)
-- CSS (Custom, responsive UI)
+- CSS
 - Axios
 
 ### Backend
@@ -34,111 +31,96 @@ This project demonstrates real-world concepts like authentication, role-based ac
 - Express.js
 - MongoDB (Atlas)
 - Mongoose
-- JWT (Authentication)
-- bcryptjs (Password hashing)
+- JSON Web Token (JWT)
+- bcryptjs
 
 ---
 
-## ⚙️ Environment Variables
+## Project Structure
 
-Create a `.env` file inside the `backend` folder:
+EventBooking  
+├── backend  
+│   ├── models  
+│   ├── routes  
+│   ├── middleware  
+│   ├── server.js  
+│   └── .env  
+│  
+└── frontend  
+    ├── src  
+    ├── public  
+    └── index.html  
 
-```env
-MONGO_URI=your_mongodb_atlas_connection_string
-PORT=5000
-JWT_SECRET=your_jwt_secret_key
-▶️ How to Run the Project
-1️⃣ Backend Setup
-bash
-Copy code
-cd backend
-npm install
-npm run dev
-Backend runs on:
+---
 
-arduino
-Copy code
-http://localhost:5000
-2️⃣ Frontend Setup
-bash
-Copy code
-cd frontend
-npm install
-npm run dev
-Frontend runs on:
+## Environment Variables
 
-arduino
-Copy code
-http://localhost:5173
-🧪 Sample Data (Events)
-To quickly add demo events:
+Create a `.env` file inside the `backend` directory with the following values:
 
-bash
-Copy code
-POST http://localhost:5000/api/events/seed
-This inserts sample events like:
+MONGO_URI=your_mongodb_connection_string  
+PORT=5000  
+JWT_SECRET=your_jwt_secret  
 
-AI & Cloud Conference
+---
 
-React Developers Meetup
+## Setup Instructions
 
-Cybersecurity Workshop
+### Backend Setup
+1. Navigate to the backend folder  
+2. Install dependencies  
+3. Start the backend server  
 
-🔐 Authentication Flow
-Passwords are hashed using bcryptjs
+Commands:
+- npm install  
+- npm run dev  
 
-JWT tokens are generated on login
+Backend will run at:  
+http://localhost:5000  
 
-Protected routes require JWT in Authorization header
+---
 
-Admin routes are restricted using role-based checks
+### Frontend Setup
+1. Navigate to the frontend folder  
+2. Install dependencies  
+3. Start the frontend server  
 
-🌍 Real-World Relevance
-This project is inspired by platforms like:
+Commands:
+- npm install  
+- npm run dev  
 
-Eventbrite
+Frontend will run at:  
+http://localhost:5173  
 
-Ticketmaster
+---
 
-It addresses real-world problems such as:
+## Sample Data (Optional)
 
-Seat availability consistency
+To populate the database with sample events for demonstration:
 
-Secure authentication
+POST request to:  
+http://localhost:5000/api/events/seed  
 
-Role-based access
+This will insert multiple sample events into the database.
 
-Dynamic UI updates from backend data
+---
 
-📸 Screens Covered (for Submission)
-Login & Registration
+## Authentication Flow
 
-Event Listing (dynamic cards)
+- User passwords are securely hashed using bcrypt
+- JWT tokens are generated during login
+- Protected routes require a valid JWT token
+- Admin routes are restricted using role-based authorization
 
-Booking flow
+---
 
-Admin panel
+## Real-World Relevance
 
-MongoDB Atlas integration
+This project is inspired by real-world event booking platforms such as Eventbrite and Ticketmaster and demonstrates booking, availability checks, and authentication workflows.
 
-🧠 Key Learnings
-MERN stack integration
+---
 
-JWT-based authentication
+## Status
 
-MongoDB schema design
-
-Handling duplicate records & errors
-
-Full-stack debugging and deployment readiness
-
-👨‍💻 Author
-
-Jai Akash
-B.Tech Computer Science
-Full Stack Developer
-
-✅ Status
-✔ Completed
-✔ Fully functional
-Open for Contribution
+- Completed  
+- Fully functional  
+- Ready for evaluation
